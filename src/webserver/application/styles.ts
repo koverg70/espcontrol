@@ -133,8 +133,8 @@ export function createWebStyles(dragAnimation: boolean): string {
         ".sp-image-age-card .sp-image-label-stack>.sp-card-sublabel{display:block}" +
         ".sp-image-label-stack:has(.sp-card-name-input){min-width:5em;max-width:100%;font-size:var(--btn-label);line-height:1.2;color:#fff}" +
         ".sp-sensor-badge{position:absolute;top:var(--sensor-top);right:var(--sensor-right);font-size:var(--sensor-fs);opacity:.5}" +
-        ".sp-graph-preview{flex:1 1 0;min-height:0;position:relative;pointer-events:none;overflow:hidden}" +
-        ".sp-graph-preview svg{position:absolute;top:10%;width:100%;height:80%}" +
+        ".sp-graph-preview{flex:1 1 0;min-height:0;position:relative;pointer-events:none;overflow:hidden;font-size:var(--btn-small-text,12px)}" +
+        ".sp-graph-preview svg{position:absolute;inset:0;width:100%;height:100%}" +
         ".sp-sensor-preview{display:flex;align-items:baseline;gap:.18em;color:var(--card-text-color,var(--preview-text-primary))}" +
         ".sp-climate-temp-card>.sp-sensor-preview,.sp-climate-icon-card>.sp-btn-icon,.sp-cover-preview>.sp-btn-icon,.sp-btn:has(>.sp-card-label-stack)>.sp-btn-icon{position:relative;inset:auto;flex:none}" +
         ".sp-climate-temp-card .sp-btn-label-row{margin-top:auto}" +
@@ -375,8 +375,8 @@ export function createWebStyles(dragAnimation: boolean): string {
         ".card-header h3{margin:0;flex:1;min-width:0}" +
         ".card-header h3 button{display:block;width:100%;min-height:54px;text-align:left;background:none;" +
         "color:inherit;font:inherit;letter-spacing:inherit;border:0;padding:6px 0;cursor:pointer;overflow-wrap:anywhere}" +
-        "#sp-device .sp-config>.card>.card-header{min-height:66px}" +
-        "#sp-device .sp-config>.card>.card-header h3 button{min-height:62px}" +
+        ":is(#sp-settings,#sp-device)>.sp-config>.card>.card-header{min-height:66px}" +
+        ":is(#sp-settings,#sp-device)>.sp-config>.card>.card-header h3 button{min-height:62px}" +
         ".card-body{padding-top:8px}" +
         ".sp-diagnostics-hint{display:flex;align-items:flex-start;gap:8px;margin:0 0 12px;padding:10px 12px;" +
         "background:var(--accent-soft);color:var(--accent-hover);border:1px solid var(--accent);" +
@@ -737,7 +737,7 @@ export function createWebStyles(dragAnimation: boolean): string {
         ".sp-fw-status{font-size:.8rem;color:var(--text2);line-height:1.4;margin:8px 0 0;text-align:right}" +
         ".sp-fw-status:empty{display:none}" +
         ".sp-fw-status.sp-update-available{color:#3dd68c}" +
-        ".sp-fw-status.sp-update-installing{color:#f9b44e}" +
+        ".sp-fw-status.sp-update-installing{color:var(--accent-hover)}" +
         ".sp-fw-status.sp-update-error{color:var(--danger)}" +
         ".sp-fw-status a{color:inherit;text-decoration:underline;text-underline-offset:2px}" +
         ".sp-fw-btn{background:var(--surface2);color:var(--text);border:1px solid var(--border);" +
@@ -748,6 +748,7 @@ export function createWebStyles(dragAnimation: boolean): string {
         ".sp-fw-btn.sp-fw-btn-busy{background:rgba(35,37,43,.5);color:#8a8d94;" +
         "border-color:rgba(74,77,84,.45);border-radius:999px;padding:8px 28px;opacity:1}" +
         ".sp-fw-btn.sp-fw-btn-busy:hover{background:rgba(35,37,43,.5);border-color:rgba(74,77,84,.45)}" +
+        ".sp-fw-btn.sp-fw-btn-installing{color:var(--accent-hover);border-color:var(--accent)}" +
         ".sp-btn-label-row{display:flex;align-items:baseline;width:100%;overflow:hidden;position:relative;z-index:1}" +
         ".sp-btn-label-row .sp-btn-label{flex:1;min-width:0}" +
         ".sp-subpage-badge{font-size:var(--subpage-fs);line-height:1;color:var(--card-text-color,var(--preview-text-primary));flex-shrink:0;" +
