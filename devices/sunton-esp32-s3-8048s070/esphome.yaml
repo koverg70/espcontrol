@@ -1,0 +1,20 @@
+# =============================================================================
+# ESPHOME ENTRY POINT - Sunton ESP32-S3 8048S070
+# =============================================================================
+# User-facing config file for the experimental Sunton ESPControl port.
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Device identity
+# ---------------------------------------------------------------------------
+substitutions:
+  name: "sunton-8048s070"
+  friendly_name: "Sunton 8048S070"
+  disable_updates: "true"
+
+# ---------------------------------------------------------------------------
+# Starter network package and local package
+# ---------------------------------------------------------------------------
+packages:
+  network_credentials: !include device/starter_network.yaml
+  setup: !include packages.yaml
